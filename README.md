@@ -48,9 +48,9 @@
 |--------------|-----------------|-----------|
 | <img src="screenshots/login.jpg" width="250"> | <img src="screenshots/otp.jpg" width="250"> | <img src="screenshots/task_list.jpg" width="250"> |
 
-| Task Creation | Task Details | Statistics |
-|---------------|--------------|------------|
-| <img src="screenshots/create_task.jpg" width="250"> | <img src="screenshots/task_details.jpg" width="250"> 
+| Task Creation | Task Details | 
+|---------------|--------------|
+| <img src="screenshots/create_task.jpg" width="250"> | <img src="screenshots/task_details.jpg" width="250"> |  
 
 ---
 
