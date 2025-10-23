@@ -46,11 +46,11 @@
 
 | Login Screen | OTP Verification | Task List |
 |--------------|-----------------|-----------|
-| <img src="screenshots/login.png" width="250"> | <img src="screenshots/otp.png" width="250"> | <img src="screenshots/task_list.png" width="250"> |
+| <img src="screenshots/login.jpg" width="250"> | <img src="screenshots/otp.jpg" width="250"> | <img src="screenshots/task_list.jpg" width="250"> |
 
 | Task Creation | Task Details | Statistics |
 |---------------|--------------|------------|
-| <img src="screenshots/create_task.png" width="250"> | <img src="screenshots/task_details.png" width="250"> 
+| <img src="screenshots/create_task.jpg" width="250"> | <img src="screenshots/task_details.jpg" width="250"> 
 
 ---
 
