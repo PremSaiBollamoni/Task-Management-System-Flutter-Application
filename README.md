@@ -50,7 +50,7 @@
 
 | Task Creation | Task Details | Statistics |
 |---------------|--------------|------------|
-| <img src="screenshots/create_task.png" width="250"> | <img src="screenshots/task_details.png" width="250"> | <img src="screenshots/stats.png" width="250"> |
+| <img src="screenshots/create_task.png" width="250"> | <img src="screenshots/task_details.png" width="250"> 
 
 ---
 
